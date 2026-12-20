@@ -21,7 +21,7 @@
 
 /* body code */
 body {
-    background-image: url('assets/images/windows98.jpg');
+    background-image: url('./assets/images/windows98.jpg');
     color: #39ff14;
     font-family: "Courier New", monospace;
     min-height: 100vh;
